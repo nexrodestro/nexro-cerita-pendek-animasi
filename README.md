@@ -23,3 +23,19 @@ blue light through floorboards, glowing shadow), a tight emotional arc
 (grandmother's lamp for lost children → the girl keeps a sliver so no child
 is ever lost in the dark), and a surprising twist: the moon is a marble,
 the shadow is the souvenir. No generic moral tale, no cliché opening.
+
+## Story
+
+"Bulan di Sawah" — a seven-year-old, Sari, drags the fallen moon home in a
+bucket, hides it under her bed, and keeps a sliver of its light in her
+pocket so no village child is ever lost in the dark again. The moon is a
+marble; the shadow is the souvenir.
+
+## Verification
+
+- Anchor: `makefun anchor 906cea4e44bc8a7c309f295362a49cd1af2e74ee round 34520789`
+- Entry sha256: `f05daca3a7ac69077d65f9b5d8bb4b46de643ffa665909dde8e5146acb425cb0`
+  (667 chars, deterministic across two runs)
+- Gate 1–1000 chars: PASS
+- Winning draft: V2b, "Bulan di Sawah" — best of 11 variants, 15/15 on
+  originality / emotion / visualisability
